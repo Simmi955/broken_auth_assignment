@@ -1,0 +1,23 @@
+Login Output =
+
+message  loginSessionId
+-------  --------------
+OTP sent 197irl
+
+OTP Verified =
+
+message      sessionId
+-------      ---------
+OTP verified 197irl
+
+Access Token = 
+
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InNpbXJhbm1hZGRocGVzaWEzM0BnbWFpbC5jb20iLCJzZXNzaW9uSWQiOiIxOTdpcmwiLCJpYXQiOjE3NzA4OTkxNTksImV4cCI6MTc3MDkwMDA1OX0.32Ggf1yOm4jMtSq0Ka8e8e6j6NMWT8vPxfkbSK6nyZI
+
+Response = 
+
+
+message        user                                                                                    success_flag
+-------        ----                                                                                    ------------
+Access granted @{email=simranmaddhpesia33@gmail.com; sessionId=197irl; iat=1770899159; exp=1770900059} FLAG-c2ltcmFubWFkZGhwZXNpYTMzQGdtYWlsLmNvbV9DT01Q...
+
